@@ -1,6 +1,6 @@
 # 视频提示词
 
-**v1.3.0** · [下载最新 ZIP](https://github.com/zqylp839-ops/video-generation-workflow/archive/refs/heads/main.zip) · [查看新版动作与接续示例](skills/video-generation-workflow/references/motion.md)
+**v1.4.0** · [下载最新 ZIP](https://github.com/zqylp839-ops/video-generation-workflow/archive/refs/heads/main.zip) · [看产品短稿与无缝循环示例](skills/video-generation-workflow/references/product-loop.md)
 
 可直接把下面一段发给 Codex。已安装旧版时先确认安装位置，避免同名冲突。
 
@@ -42,10 +42,15 @@ $video-generation-workflow 试片第 2 秒就碎了，应该第二次按压才�
 | 默认偏好、细节层级 | [模式与精度](skills/video-generation-workflow/references/profiles.md) |
 | 首尾帧、分镜、批量交付 | [参考与分镜](skills/video-generation-workflow/references/direction.md) |
 | 材质、时间轴、声音、试片修订 | [编写与复核](skills/video-generation-workflow/references/review.md) |
+| 图生视频、跨镜续写、口型与卡点 | [动作与接续](skills/video-generation-workflow/references/motion.md) |
+| 手部遮挡、包装一致性、循环接缝 | [产品与循环](skills/video-generation-workflow/references/product-loop.md) |
 
 ## 方法参考
 
 以下资料启发了新版的检查方法。中文规则和示例独立编写，无需安装这些项目。
+
+- [Scenario Inc. · Scenario Video Ads](https://github.com/scenario-labs/skills/blob/main/skills/scenario-video-ads/SKILL.md)（[MIT](https://github.com/scenario-labs/skills/blob/main/LICENSE)）启发了产品特征与原图的逐项对照。
+- [Google · Gemini Omni Flash API](https://github.com/google-gemini/gemini-skills/blob/main/skills/gemini-omni-flash-api/SKILL.md)（[Apache 2.0](https://github.com/google-gemini/gemini-skills/blob/main/LICENSE)）提供了循环使用相同首尾参考的思路。具体功能以使用的模型入口为准。
 
 - [Scenario Inc. · Scenario Seedance Storyboard](https://github.com/scenario-labs/skills/blob/main/skills/scenario-seedance-storyboard/SKILL.md)（[MIT](https://github.com/scenario-labs/skills/blob/main/LICENSE)）帮助梳理跨镜姿态和支撑关系。
 - [vargai Inc. · Varg Video Prompting](https://github.com/vargHQ/skills/blob/main/varg-video-prompting/SKILL.md)（[MIT](https://github.com/vargHQ/skills/blob/main/LICENSE)）启发了原图纠偏和对白检查。
