@@ -1,5 +1,13 @@
 # 视频提示词
 
+**v1.3.0** · [下载最新 ZIP](https://github.com/zqylp839-ops/video-generation-workflow/archive/refs/heads/main.zip) · [查看新版动作与接续示例](skills/video-generation-workflow/references/motion.md)
+
+可直接把下面一段发给 Codex。已安装旧版时先确认安装位置，避免同名冲突。
+
+~~~text
+请从 https://github.com/zqylp839-ops/video-generation-workflow 的 main 分支安装 skills/video-generation-workflow 到我的个人技能目录。若已有同名 Skill，请先备份并原位更新，保留其他配置。完成后验证入口与引用文件。
+~~~
+
 一个中文优先的 Codex Skill。可以从一句创意开始，也可以接手已有剧本、参考图、分镜或试片，输出能直接复制的视频提示词。
 
 **个人模式**默认竖屏 9:16，把关键动作写到触发、变化和停稳，每个生成单元交一段完整提示词。**通用模式**可自定画幅、语言、精度和复制格式。明确指定的条件始终优先。
@@ -35,4 +43,13 @@ $video-generation-workflow 试片第 2 秒就碎了，应该第二次按压才�
 | 首尾帧、分镜、批量交付 | [参考与分镜](skills/video-generation-workflow/references/direction.md) |
 | 材质、时间轴、声音、试片修订 | [编写与复核](skills/video-generation-workflow/references/review.md) |
 
-采用 [MIT 许可证](LICENSE)。
+## 方法参考
+
+以下资料启发了新版的检查方法。中文规则和示例独立编写，无需安装这些项目。
+
+- [Scenario Inc. · Scenario Seedance Storyboard](https://github.com/scenario-labs/skills/blob/main/skills/scenario-seedance-storyboard/SKILL.md)（[MIT](https://github.com/scenario-labs/skills/blob/main/LICENSE)）帮助梳理跨镜姿态和支撑关系。
+- [vargai Inc. · Varg Video Prompting](https://github.com/vargHQ/skills/blob/main/varg-video-prompting/SKILL.md)（[MIT](https://github.com/vargHQ/skills/blob/main/LICENSE)）启发了原图纠偏和对白检查。
+- [Serge Shima · Visual Skills / Video](https://github.com/smixs/visual-skills/blob/main/video/SKILL.md)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）启发了镜头信息变化与高潮、尾帧的区分。这里结合产品展示和保留原稿的需要重新设计。
+- [Runway 图生视频指南](https://help.runwayml.com/hc/en-us/articles/48324313115155-Image-to-Video-Prompting-Guide) 与 [Google 视频生成建议](https://docs.cloud.google.com/gemini/platform/models/video/best-practice) 用于核对首图运动线索与动作描述方式。
+
+本仓库原创内容采用 [MIT 许可证](LICENSE)。外部资料遵循各自许可。
